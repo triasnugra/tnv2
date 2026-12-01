@@ -27392,13 +27392,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, OBV divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 754,
   "prev": "26c003af25daba0c3efd",
-  "h": "9097367f5a545011661f"
+  "h": "9097367f5a545011661f",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 3620.56,
+   "h": "kedaluwarsa",
+   "R": -0.115,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 3620.56,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795586400000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|BTC",
@@ -27415,13 +27428,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.49,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 755,
   "prev": "9097367f5a545011661f",
-  "h": "04ca61f54e2c22036257"
+  "h": "04ca61f54e2c22036257",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 60476.01,
+   "h": "kedaluwarsa",
+   "R": -0.031,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 60476.01,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795615200000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|ETH",
@@ -27438,13 +27464,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.03,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 756,
   "prev": "04ca61f54e2c22036257",
-  "h": "6da3ba35f0d320eccb53"
+  "h": "6da3ba35f0d320eccb53",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 1698.81,
+   "h": "kedaluwarsa",
+   "R": -0.051,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 1698.81,
+   "h": "kedaluwarsa",
+   "R": 0.051,
+   "tx": 1796099057827
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|BNB",
@@ -27461,13 +27500,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 757,
   "prev": "6da3ba35f0d320eccb53",
-  "h": "bbdf2f8e88a45d3f0967"
+  "h": "bbdf2f8e88a45d3f0967",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 553.75,
+   "h": "kedaluwarsa",
+   "R": -0.392,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 553.75,
+   "h": "kedaluwarsa",
+   "R": 0.392,
+   "tx": 1796099057827
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|NEAR",
@@ -27484,13 +27536,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 1.36,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 758,
   "prev": "bbdf2f8e88a45d3f0967",
-  "h": "ce12e6d849fdda05e5ae"
+  "h": "ce12e6d849fdda05e5ae",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 2.992,
+   "h": "kedaluwarsa",
+   "R": 0.992,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 2.992,
+   "h": "kedaluwarsa",
+   "R": -0.992,
+   "tx": 1796099057827
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|SUI",
@@ -27507,13 +27572,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.17,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 759,
   "prev": "ce12e6d849fdda05e5ae",
-  "h": "3a2e4809e512ef80a80d"
+  "h": "3a2e4809e512ef80a80d",
+  "tx": 1796099057827,
+  "bm": {
+   "e": 0.6717,
+   "h": "kedaluwarsa",
+   "R": -0.226,
+   "tx": 1796099057827
+  },
+  "bi": {
+   "e": 0.6717,
+   "h": "kedaluwarsa",
+   "R": 0.226,
+   "tx": 1796099057827
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|PROM",
@@ -27530,13 +27608,26 @@
   "keyakinan": "",
   "alasan": "Three Top: 2 sentuhan lalu manipulasi di atas, Wolf: breakout trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 760,
   "prev": "3a2e4809e512ef80a80d",
-  "h": "d2999430bc86bef83c25"
+  "h": "d2999430bc86bef83c25",
+  "tx": 1796099057828,
+  "bm": {
+   "e": 5.162,
+   "h": "kedaluwarsa",
+   "R": 1.77,
+   "tx": 1796099057828
+  },
+  "bi": {
+   "e": 5.162,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795518000000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|MUB",
@@ -27589,13 +27680,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.11,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 762,
   "prev": "0202f087b6e0f47b05dc",
-  "h": "7be1bd0140b09d73b2d3"
+  "h": "7be1bd0140b09d73b2d3",
+  "tx": 1796099057828,
+  "bm": {
+   "e": 9.069,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795615200000
+  },
+  "bi": {
+   "e": 9.069,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795532400000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|CRCLB",
@@ -27612,13 +27716,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 763,
   "prev": "7be1bd0140b09d73b2d3",
-  "h": "b30b003a0ea18b63a927"
+  "h": "b30b003a0ea18b63a927",
+  "tx": 1796099057828,
+  "bm": {
+   "e": 51,
+   "h": "kedaluwarsa",
+   "R": 0.116,
+   "tx": 1796099057828
+  },
+  "bi": {
+   "e": 51,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795590000000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|LTC",
@@ -27642,7 +27759,19 @@
   "seq": 764,
   "prev": "b30b003a0ea18b63a927",
   "h": "87ab38b5deca0b89b608",
-  "tx": 1795820400000
+  "tx": 1795820400000,
+  "bm": {
+   "e": 41.5,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795658400000
+  },
+  "bi": {
+   "e": 41.5,
+   "h": "kedaluwarsa",
+   "R": 1.185,
+   "tx": 1796099057828
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|AAVE",
@@ -27666,7 +27795,19 @@
   "seq": 765,
   "prev": "87ab38b5deca0b89b608",
   "h": "834d362698a313bc81d3",
-  "tx": 1795611600000
+  "tx": 1795611600000,
+  "bm": {
+   "e": 98.19,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795590000000
+  },
+  "bi": {
+   "e": 98.19,
+   "h": "kedaluwarsa",
+   "R": 0.119,
+   "tx": 1796099057828
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|QQQB",
@@ -27683,13 +27824,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.62,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 766,
   "prev": "834d362698a313bc81d3",
-  "h": "94673a1400fce5de0781"
+  "h": "94673a1400fce5de0781",
+  "tx": 1796099057828,
+  "bm": {
+   "e": 651.47,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795615200000
+  },
+  "bi": {
+   "e": 651.47,
+   "h": "kedaluwarsa",
+   "R": -0.284,
+   "tx": 1796099057828
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|GOOGLB",
@@ -27778,13 +27932,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.33,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 769,
   "prev": "5781eb35bd10a5b0b5ee",
-  "h": "ed2835bff9dc908c540a"
+  "h": "ed2835bff9dc908c540a",
+  "tx": 1796099057829,
+  "bm": {
+   "e": 0.2421,
+   "h": "kedaluwarsa",
+   "R": -0.366,
+   "tx": 1796099057829
+  },
+  "bi": {
+   "e": 0.2421,
+   "h": "kedaluwarsa",
+   "R": 0.366,
+   "tx": 1796099057829
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|SOL",
@@ -27844,7 +28011,19 @@
   "seq": 771,
   "prev": "1d0f4e71853f073ab956",
   "h": "f81e473a2e5d77cb86a6",
-  "tx": 1795755600000
+  "tx": 1795755600000,
+  "bm": {
+   "e": 0.9521,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795532400000
+  },
+  "bi": {
+   "e": 0.9521,
+   "h": "kedaluwarsa",
+   "R": -0.131,
+   "tx": 1796099057829
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|UNI",
@@ -27861,13 +28040,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.82,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 772,
   "prev": "f81e473a2e5d77cb86a6",
-  "h": "c56e55a6b9b5ae57a7af"
+  "h": "c56e55a6b9b5ae57a7af",
+  "tx": 1796099057829,
+  "bm": {
+   "e": 4.861,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795615200000
+  },
+  "bi": {
+   "e": 4.861,
+   "h": "kedaluwarsa",
+   "R": -0.281,
+   "tx": 1796099057829
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|DOGE",
@@ -27884,13 +28076,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 1.02,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 773,
   "prev": "c56e55a6b9b5ae57a7af",
-  "h": "4529ad5ee60163ea4abb"
+  "h": "4529ad5ee60163ea4abb",
+  "tx": 1796099057830,
+  "bm": {
+   "e": 0.05635,
+   "h": "kedaluwarsa",
+   "R": 0.828,
+   "tx": 1796099057830
+  },
+  "bi": {
+   "e": 0.05635,
+   "h": "kedaluwarsa",
+   "R": -0.828,
+   "tx": 1796099057830
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|ADA",
@@ -27907,13 +28112,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.91,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 774,
   "prev": "4529ad5ee60163ea4abb",
-  "h": "8d4a3c88a751a35d7f70"
+  "h": "8d4a3c88a751a35d7f70",
+  "tx": 1796099057830,
+  "bm": {
+   "e": 0.1482,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795611600000
+  },
+  "bi": {
+   "e": 0.1482,
+   "h": "kedaluwarsa",
+   "R": -0.351,
+   "tx": 1796099057830
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|TAO",
@@ -27930,13 +28148,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.68,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 775,
   "prev": "8d4a3c88a751a35d7f70",
-  "h": "a62a241305ee813e51e8"
+  "h": "a62a241305ee813e51e8",
+  "tx": 1796099057830,
+  "bm": {
+   "e": 190.1,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795575600000
+  },
+  "bi": {
+   "e": 190.1,
+   "h": "kedaluwarsa",
+   "R": 0.294,
+   "tx": 1796099057830
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|PUMP",
@@ -27953,13 +28184,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 1.4,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 776,
   "prev": "a62a241305ee813e51e8",
-  "h": "fbc51eb1d6412f5a30cd"
+  "h": "fbc51eb1d6412f5a30cd",
+  "tx": 1796099057830,
+  "bm": {
+   "e": 0.002517,
+   "h": "kedaluwarsa",
+   "R": 1.396,
+   "tx": 1796099057830
+  },
+  "bi": {
+   "e": 0.002517,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|AVAX",
@@ -27976,13 +28220,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.06,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 777,
   "prev": "fbc51eb1d6412f5a30cd",
-  "h": "ee2a44410ad840701f44"
+  "h": "ee2a44410ad840701f44",
+  "tx": 1796099057830,
+  "bm": {
+   "e": 6.801,
+   "h": "kedaluwarsa",
+   "R": -0.132,
+   "tx": 1796099057830
+  },
+  "bi": {
+   "e": 6.801,
+   "h": "kedaluwarsa",
+   "R": 0.132,
+   "tx": 1796099057830
+  }
  },
  {
   "id": "2026-11-24|Eliz v2|ETH",
@@ -27999,13 +28256,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.03,
   "engine": "cdaa11430a4b55e8",
   "fwd": 1,
   "seq": 778,
   "prev": "ee2a44410ad840701f44",
-  "h": "70218247446e511a379f"
+  "h": "70218247446e511a379f",
+  "tx": 1796099057832,
+  "bm": {
+   "e": 1698.81,
+   "h": "kedaluwarsa",
+   "R": -0.051,
+   "tx": 1796099057832
+  },
+  "bi": {
+   "e": 1698.81,
+   "h": "kedaluwarsa",
+   "R": 0.051,
+   "tx": 1796099057832
+  }
  },
  {
   "id": "2026-11-24|Eliz v2|SUI",
@@ -28022,13 +28292,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.17,
   "engine": "cdaa11430a4b55e8",
   "fwd": 1,
   "seq": 779,
   "prev": "70218247446e511a379f",
-  "h": "d6a76dcc537ba9437475"
+  "h": "d6a76dcc537ba9437475",
+  "tx": 1796099057832,
+  "bm": {
+   "e": 0.6717,
+   "h": "kedaluwarsa",
+   "R": -0.226,
+   "tx": 1796099057832
+  },
+  "bi": {
+   "e": 0.6717,
+   "h": "kedaluwarsa",
+   "R": 0.226,
+   "tx": 1796099057832
+  }
  },
  {
   "id": "2026-11-24|Eliz v2|CRCLB",
@@ -28045,13 +28328,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "cdaa11430a4b55e8",
   "fwd": 1,
   "seq": 780,
   "prev": "d6a76dcc537ba9437475",
-  "h": "517e92ee0bbf4e945092"
+  "h": "517e92ee0bbf4e945092",
+  "tx": 1796099057832,
+  "bm": {
+   "e": 51,
+   "h": "kedaluwarsa",
+   "R": 0.116,
+   "tx": 1796099057832
+  },
+  "bi": {
+   "e": 51,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795590000000
+  }
  },
  {
   "id": "2026-11-26|Aturan Eliz|XRP",
@@ -28226,7 +28522,19 @@
   "seq": 787,
   "prev": "2ec0b6d4668496916222",
   "h": "d3de5e5260a652419212",
-  "tx": 1796090400000
+  "tx": 1796090400000,
+  "bm": {
+   "e": 0.00000359,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795705200000
+  },
+  "bi": {
+   "e": 0.00000359,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796094000000
+  }
  },
  {
   "id": "2026-11-26|Aturan Eliz|DOGE",
@@ -28358,13 +28666,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 793,
   "prev": "e62733bc86894b65bf08",
-  "h": "934d5f958ef15200be1d"
+  "h": "934d5f958ef15200be1d",
+  "tx": 1796094000000,
+  "bm": {
+   "e": 0.6779,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795705200000
+  },
+  "bi": {
+   "e": 0.6779,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795939200000
+  }
  },
  {
   "id": "2026-11-26|Aturan Eliz|ADA",
@@ -29205,13 +29526,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 827,
   "prev": "c043dc9dbff9b1798585",
-  "h": "22835baf0d7a72068a5d"
+  "h": "22835baf0d7a72068a5d",
+  "tx": 1796094000000,
+  "bm": {
+   "e": 0.6845,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795788000000
+  },
+  "bi": {
+   "e": 0.6845,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795939200000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|LTC",
@@ -30121,13 +30455,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 864,
   "prev": "44874c8c2d67b2017e22",
-  "h": "9715d909fe50e0323600"
+  "h": "9715d909fe50e0323600",
+  "tx": 1796094000000
  },
  {
   "id": "2026-11-28|Aturan Eliz|SPCXB",
