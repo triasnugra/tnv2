@@ -84,7 +84,20 @@ for(const r of rows.filter(r=>r.fwd&&(r.agen===PROTO.agen||r.agen===PROTO2.agen)
 
 // 2) prediksi baru (sekali sehari, setelah candle harian tutup)
 const hr=new Date().getUTCHours();
-if(process.env.FORCE||(hr>=1&&hr<=5)){
+// Jendela sinyal harian: 01:00-11:59 UTC (candle harian tutup 00:00 UTC; batas 12:00 UTC menjaga sinyal tidak jauh dari penutupan).
+// Cron GitHub tidak dijamin tepat waktu (bisa telat/terlewat), jadi jendela dilebarkan dari 01-05 menjadi 01-11 UTC.
+// Sesi sinyal berjalan SEKALI per hari: setelah ada catatan sesi hari ini, run berikutnya hanya menilai jurnal.
+// FORCE=1 (Run workflow > force) tetap memaksa sesi kapan saja. File ini tidak masuk hash mesin, jadi forward test tidak terpengaruh.
+const WIN_START=1,WIN_END=12,inWin=hr>=WIN_START&&hr<WIN_END;
+// Penanda sesi harian (data/sesi.json). Baris v1 hari ini juga dianggap sesi selesai (kompatibel dengan run lama).
+const SES='data/sesi.json',sesi=(()=>{try{return fs.existsSync(SES)?JSON.parse(fs.readFileSync(SES,'utf8')):[]}catch{return []}})();
+const sesiSelesai=sesi.some(x=>x.d===today)||rows.some(r=>r.id.startsWith(`${today}|${AG1}|`));
+const markSesi=(k,l)=>{if(sesi.some(x=>x.d===today))return;sesi.push({d:today,utc:new Date().toISOString().slice(11,16),kandidat:k,lolos:l});fs.mkdirSync('data',{recursive:true});fs.writeFileSync(SES,JSON.stringify(sesi.slice(-90),null,1))};
+if(!process.env.FORCE){
+ if(sesiSelesai)console.log('Sesi sinyal '+today+' sudah ada; run ini hanya menilai jurnal.');
+ else if(!inWin&&hr<WIN_START)console.log('Belum jendela sinyal ('+hr+' UTC < 0'+WIN_START+':00 UTC); run ini hanya menilai jurnal.');
+ else if(!inWin)console.log('::warning::Sesi sinyal '+today+' TERLEWAT: tidak ada run di jendela 0'+WIN_START+'-'+WIN_END+' UTC (kini '+hr+' UTC). Jalankan workflow manual dengan force bila ingin sinyal terlambat.')}
+if(process.env.FORCE||(inWin&&!sesiSelesai)){try{
  const t=await bj('ticker/24hr');
  const top=t.filter(x=>x.symbol.endsWith('USDT')&&!NOT.test(x.symbol.slice(0,-4))).sort((a,b)=>b.quoteVolume-a.quoteVolume).slice(0,40);
  const F40=[];
@@ -102,7 +115,7 @@ if(process.env.FORCE||(hr>=1&&hr<=5)){
   for(const d of drop)logGate({id:`${today}|${AG1}|${d.item.f.s}`,d:today,aset:d.item.f.s,arah:d.item.f.side==1?'LONG':'SHORT',v2:'TOLAK',alasan:[d.reason],skor:d.item.g.score});
   for(const x of keep){const f=x.f;logGate({id:`${today}|${AG1}|${f.s}`,d:today,aset:f.s,arah:f.side==1?'LONG':'SHORT',v2:'LOLOS',alasan:[],skor:x.g.score});
    addRow(AG2,f.s,{arah:f.side==1?'LONG':'SHORT',entry:f.entry,sl:f.sl,tp:f.tp,alasan:f.why.join(', ')},f.px,al,ENGINE_V2)}
-  console.log('gerbang v2:',ev.length,'kandidat,',keep.length,'lolos,',ev.length-keep.length,'ditolak')}
+  console.log('gerbang v2:',ev.length,'kandidat,',keep.length,'lolos,',ev.length-keep.length,'ditolak');markSesi(ev.length,keep.length)}
  const bundle=cand.map(f=>({aset:f.s,harga:q(f.px),tren_harian:['turun','netral','naik'][f.tr+1],btc_tren:['turun','netral','naik'][(btc?.tr??0)+1],ema20:q(f.e20),ema50:q(f.e50),rsi14:Math.round(f.rsi),obv_divergence:f.obvDiv,rsi_divergence:f.rsiDiv,range60d_high:q(f.H),range60d_low:q(f.L),posisi_range_pct:Math.round(f.pos*100),fib075:q(f.f75),deviasi_bawah_5h:f.devUp,deviasi_atas_5h:f.devDn,volume24h_usd:Math.round(f.qv)}));
  const px=Object.fromEntries(cand.map(f=>[f.s,f.px]));
  if(process.env.USE_AI&&bundle.length)for(const[n,a]of Object.entries(AI)){const key=process.env[a.key];if(!key)continue;
@@ -111,6 +124,7 @@ if(process.env.FORCE||(hr>=1&&hr<=5)){
     for(const o of j.hasil||[]){const as=String(o.aset||'').toUpperCase();if(px[as])addRow(`${n} (${mode})`,as,o,px[as],al)}
     console.log(n,mode,'ok')}catch(e){console.log(n,mode,'gagal:',e.message)}
    await sleep(2500)}}
+}catch(e){console.log('::error::Sesi sinyal gagal: '+(e&&e.message||e)+' (jurnal yang sudah dinilai tetap disimpan; run berikutnya di jendela akan mencoba lagi)');process.exitCode=1}
 }
 fs.mkdirSync('data',{recursive:true});
 fs.writeFileSync(F,JSON.stringify(rows,null,1));
