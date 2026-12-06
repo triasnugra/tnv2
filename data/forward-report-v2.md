@@ -1,7 +1,7 @@
 # Forward test CryptoEliz (Eliz v2)
 
 - Mulai: 2026-10-29T01:19:08.176Z | agen: Eliz v2 | mesin terkunci: cdaa11430a4b55e8
-- Integritas jurnal: OK (1025 baris tersegel, ujung rantai c6dc98647a8bc13cc4a8)
+- Integritas jurnal: OK (1060 baris tersegel, ujung rantai 843dc6dedd12f9386ade)
 - Tercatat sesuai protokol: 33 (selesai 31, menunggu 2, dilewati dedupe 7)
 
 ## Kemajuan menuju evaluasi
