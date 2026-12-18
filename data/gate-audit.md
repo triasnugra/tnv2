@@ -1,6 +1,6 @@
 # Audit gerbang kualitas Mesin 2 v2
 
-Dibuat 2026-12-18T13:14:32.368Z. Biaya: 0.15% per trade pulang-pergi.
+Dibuat 2026-12-18T18:19:25.383Z. Biaya: 0.15% per trade pulang-pergi.
 
 ## A. Audit retrospektif (IN-SAMPLE, bukan bukti)
 
@@ -10,8 +10,8 @@ Minggu independen di data ini: 11. Interval bootstrap per minggu dengan kurang d
 
 | Kelompok | Sinyal | Terisi | TP/SL | Win% [CI 95% Wilson] | R/trade | CI 95% R/trade (bootstrap minggu) | Total R | MaxDD (R) |
 |---|---|---|---|---|---|---|---|---|
-| Semua sinyal v1 (setelah dedupe) | 505 | 277 | 87/142 | 38% [32%-44%] | +0.15 | [-0.10, +0.41] | +42.26 | 31.6 |
-| Lolos gerbang (tiruan) | 89 | 68 | 28/24 | 54% [41%-67%] | +0.52 | [+0.18, +0.81] | +35.58 | 8.3 |
+| Semua sinyal v1 (setelah dedupe) | 505 | 278 | 87/143 | 38% [32%-44%] | +0.15 | [-0.10, +0.40] | +41.25 | 31.6 |
+| Lolos gerbang (tiruan) | 89 | 69 | 28/25 | 53% [40%-66%] | +0.50 | [+0.16, +0.78] | +34.57 | 8.3 |
 | Ditolak gerbang (tiruan) | 416 | 209 | 59/118 | 33% [27%-41%] | +0.03 | [-0.22, +0.30] | +6.68 | 33.3 |
 
 ### Per alasan penolakan (satu sinyal bisa punya lebih dari satu alasan)
@@ -25,6 +25,6 @@ Bacaan jujur: bandingkan baris "Ditolak" dengan "Lolos". Bila yang ditolak meman
 
 ## B. Audit forward (keputusan gerbang dicatat sebelum hasil ada)
 
-- Kandidat v1 yang punya keputusan gerbang: 377 (selesai 334, terisi 192 dari syarat 150; minggu 8 dari 20)
+- Kandidat v1 yang punya keputusan gerbang: 377 (selesai 335, terisi 193 dari syarat 150; minggu 8 dari 20)
 
 **TERKUNCI.** Perbandingan lolos vs ditolak disembunyikan sampai syarat evaluasi terpenuhi, supaya gerbang tidak diubah-ubah berdasarkan hasil sementara. `--peek` tersedia tetapi hasilnya TIDAK SAH.

@@ -44499,13 +44499,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1244,
   "prev": "cffa00b0a0b141894825",
-  "h": "c0d7de9ceb570ea593a8"
+  "h": "c0d7de9ceb570ea593a8",
+  "tx": 1797613200000,
+  "bm": {
+   "e": 87.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797480000000
+  },
+  "bi": {
+   "e": 87.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ETH",
@@ -44871,13 +44884,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1259,
   "prev": "68ae334d0ddac7f842e4",
-  "h": "107e3b73d527e14b5783"
+  "h": "107e3b73d527e14b5783",
+  "tx": 1797602400000,
+  "bm": {
+   "e": 0.0404,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797559200000
+  },
+  "bi": {
+   "e": 0.0404,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797606000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|TAO",
@@ -45183,13 +45209,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1272,
   "prev": "3eb3a3e04967dd3fdc48",
-  "h": "4da74e8617d84988d74c"
+  "h": "4da74e8617d84988d74c",
+  "tx": 1797609600000,
+  "bm": {
+   "e": 89.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797487200000
+  },
+  "bi": {
+   "e": 89.4,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797516000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|BTC",
@@ -45943,13 +45982,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1305,
   "prev": "e2ab00c1679874a8884b",
-  "h": "e29e5bd767f5dfdae634"
+  "h": "e29e5bd767f5dfdae634",
+  "tx": 1797609600000
  },
  {
   "id": "2026-12-18|Aturan Eliz|BTC",
