@@ -43829,13 +43829,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1221,
   "prev": "637afe5437ad93a897a7",
-  "h": "d1f479c75551677668c7"
+  "h": "d1f479c75551677668c7",
+  "tx": 1797642000000
  },
  {
   "id": "2026-12-15|Aturan Eliz|GOOGLB",
@@ -44233,13 +44234,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1234,
   "prev": "fb07e712ecf048b7b632",
-  "h": "29fe1755a6c1e0caa13f"
+  "h": "29fe1755a6c1e0caa13f",
+  "tx": 1797642000000,
+  "bm": {
+   "e": 435.24,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 435.24,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797627600000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|NEAR",
@@ -46879,13 +46893,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1341,
   "prev": "eb1bc470a9959983201e",
-  "h": "e19bcf3b06f5d711bd80"
+  "h": "e19bcf3b06f5d711bd80",
+  "tx": 1797649200000
  },
  {
   "id": "2026-12-19|Aturan Eliz|STRK",
