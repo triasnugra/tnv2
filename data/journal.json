@@ -49968,13 +49968,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1438,
   "prev": "5eeffd35eee263568002",
-  "h": "df996b69be44ee7d3647"
+  "h": "df996b69be44ee7d3647",
+  "tx": 1798037220000,
+  "bm": {
+   "e": 0.00696,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798002000000
+  },
+  "bi": {
+   "e": 0.00696,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798005600000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|PEPE",
