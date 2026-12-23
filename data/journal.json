@@ -50372,13 +50372,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1455,
   "prev": "24b7ed49dfaf2a321a14",
-  "h": "e9231d067a447ba9952f"
+  "h": "e9231d067a447ba9952f",
+  "tx": 1798056000000,
+  "bm": {
+   "e": 0.002516,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798052400000
+  },
+  "bi": {
+   "e": 0.002516,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798048800000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|INIT",
