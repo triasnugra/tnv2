@@ -1,6 +1,6 @@
 # Audit gerbang kualitas Mesin 2 v2
 
-Dibuat 2026-12-27T23:37:54.825Z. Biaya: 0.15% per trade pulang-pergi.
+Dibuat 2026-12-28T05:42:46.588Z. Biaya: 0.15% per trade pulang-pergi.
 
 ## A. Audit retrospektif (IN-SAMPLE, bukan bukti)
 
@@ -10,21 +10,21 @@ Minggu independen di data ini: 12. Interval bootstrap per minggu dengan kurang d
 
 | Kelompok | Sinyal | Terisi | TP/SL | Win% [CI 95% Wilson] | R/trade | CI 95% R/trade (bootstrap minggu) | Total R | MaxDD (R) |
 |---|---|---|---|---|---|---|---|---|
-| Semua sinyal v1 (setelah dedupe) | 579 | 300 | 90/155 | 37% [31%-43%] | +0.12 | [-0.12, +0.36] | +34.89 | 31.6 |
-| Lolos gerbang (tiruan) | 93 | 72 | 30/25 | 55% [42%-67%] | +0.52 | [+0.19, +0.79] | +37.62 | 8.3 |
-| Ditolak gerbang (tiruan) | 486 | 228 | 60/130 | 32% [25%-38%] | -0.01 | [-0.25, +0.24] | -2.73 | 33.3 |
+| Semua sinyal v1 (setelah dedupe) | 587 | 301 | 90/155 | 37% [31%-43%] | +0.11 | [-0.12, +0.35] | +34.26 | 31.6 |
+| Lolos gerbang (tiruan) | 94 | 72 | 30/25 | 55% [42%-67%] | +0.52 | [+0.19, +0.79] | +37.62 | 8.3 |
+| Ditolak gerbang (tiruan) | 493 | 229 | 60/130 | 32% [25%-38%] | -0.01 | [-0.25, +0.23] | -3.36 | 33.3 |
 
 ### Per alasan penolakan (satu sinyal bisa punya lebih dari satu alasan)
 
 | Kelompok | Sinyal | Terisi | TP/SL | Win% [CI 95% Wilson] | R/trade | CI 95% R/trade (bootstrap minggu) | Total R | MaxDD (R) |
 |---|---|---|---|---|---|---|---|---|
-| ENTRY_TERLALU_JAUH | 404 | 154 | 45/82 | 35% [28%-44%] | +0.07 | [-0.20, +0.32] | +10.82 | 16.2 |
-| MELAWAN_TREN_TANPA_KONFLUENSI | 214 | 135 | 27/85 | 24% [17%-33%] | -0.19 | [-0.41, +0.09] | -26.24 | 34.3 |
+| ENTRY_TERLALU_JAUH | 409 | 154 | 45/82 | 35% [28%-44%] | +0.07 | [-0.20, +0.32] | +10.82 | 16.2 |
+| MELAWAN_TREN_TANPA_KONFLUENSI | 218 | 136 | 27/85 | 24% [17%-33%] | -0.20 | [-0.41, +0.09] | -26.87 | 34.3 |
 
 Bacaan jujur: bandingkan baris "Ditolak" dengan "Lolos". Bila yang ditolak memang jauh lebih buruk, hipotesis H3/H5 masuk akal untuk diuji ke depan. Belum lebih dari itu.
 
 ## B. Audit forward (keputusan gerbang dicatat sebelum hasil ada)
 
-- Kandidat v1 yang punya keputusan gerbang: 451 (selesai 403, terisi 215 dari syarat 150; minggu 9 dari 20)
+- Kandidat v1 yang punya keputusan gerbang: 459 (selesai 407, terisi 216 dari syarat 150; minggu 9 dari 20)
 
 **TERKUNCI.** Perbandingan lolos vs ditolak disembunyikan sampai syarat evaluasi terpenuhi, supaya gerbang tidak diubah-ubah berdasarkan hasil sementara. `--peek` tersedia tetapi hasilnya TIDAK SAH.
