@@ -1,6 +1,6 @@
 # Audit gerbang kualitas Mesin 2 v2
 
-Dibuat 2026-12-28T16:01:52.729Z. Biaya: 0.15% per trade pulang-pergi.
+Dibuat 2026-12-29T00:46:19.907Z. Biaya: 0.15% per trade pulang-pergi.
 
 ## A. Audit retrospektif (IN-SAMPLE, bukan bukti)
 
